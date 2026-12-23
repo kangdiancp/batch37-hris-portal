@@ -1,0 +1,1165 @@
+{
+  "info": {
+    "_postman_id": "4021bc93-3b8a-458c-8231-797b3ac65c53",
+    "name": "Microservices-Batch36",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "31104244"
+  },
+  "item": [
+    {
+      "name": "auth-service-api",
+      "item": [
+        {
+          "name": "auth-otp",
+          "item": [
+            {
+              "name": "signup",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"username\": \"diancp\",\r\n  \"email\": \"diancp79@gmail.com\",\r\n  \"password\": \"rahas1@XX\",\r\n  \"fullName\": \"diancp\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/signup",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "signup"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "verifyOtp",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"diancp79@gmail.com\",\r\n  \"otp\" : \"348746\",\r\n  \"purpose\": \"PIN_RESET\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/otp/verify",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "otp",
+                    "verify"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "login",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"identifier\": \"diancp79@gmail.com\",\r\n  \"password\": \"rahas1@XX\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/login",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "sendOtp",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\":\"diancp79@gmail.com\",\r\n  \"purpose\":\"PIN_RESET\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/otp/send",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "otp",
+                    "send"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdatePassword",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"diancp79@gmail.com\",\r\n  \"otp\" : \"891006\",\r\n  \"purpose\": \"EMAIL_VERIFY\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/update-password",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "update-password"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "refresh",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"refreshToken\":\"a68335cf-9355-4954-97e9-e7037492d35d\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/refresh",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "refresh"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "logout",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"refreshToken\": \"a68335cf-9355-4954-97e9-e7037492d35d\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/logout",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "logout"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "getUsers",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"refreshToken\": \"a68335cf-9355-4954-97e9-e7037492d35d\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/users",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "users"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "me",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"refreshToken\": \"f047b1d8-2ce3-4bad-a890-bbe7d396300c\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/me",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "me"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "health",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{auth_url}}/api/health",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "health"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "oauth",
+          "item": [
+            {
+              "name": "providers",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/oauth/providers",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "oauth",
+                    "providers"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "provider-link",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/oauth/:provider/link",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "oauth",
+                    ":provider",
+                    "link"
+                  ],
+                  "variable": [
+                    {
+                      "key": "provider",
+                      "value": "google"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "provider-authorize",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/oauth/google/authorize",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "oauth",
+                    "google",
+                    "authorize"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "provider-callback",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{auth_url}}/api/auth/oauth/google/callback",
+                  "host": [
+                    "{{auth_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "oauth",
+                    "google",
+                    "callback"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hr-service-api",
+      "item": [
+        {
+          "name": "departments",
+          "item": [
+            {
+              "name": "findAllDepartment",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/departments",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "departments"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "findById",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/departments",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "departments"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "create",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"department_name\": \"Medsos\",\r\n    \"location_id\": 1700\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/departments",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "departments"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"department_id\": 12,\r\n    \"department_name\": \"Medsos Tiktok\",\r\n    \"location_id\": 1700\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/departments/12",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "departments",
+                    "12"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"department_id\": 12,\r\n    \"department_name\": \"Medsos Tiktok\",\r\n    \"location_id\": 1700\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/departments/12",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "departments",
+                    "12"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Regions",
+          "item": [
+            {
+              "name": "findAll",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/regions?page=1&limit=3",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "regions"
+                  ],
+                  "query": [
+                    {
+                      "key": "page",
+                      "value": "1"
+                    },
+                    {
+                      "key": "limit",
+                      "value": "3"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "findById",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/regions/1",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "regions",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "findByIdCountries",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/regions/3?include=countries",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "regions",
+                    "3"
+                  ],
+                  "query": [
+                    {
+                      "key": "include",
+                      "value": "countries"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "create",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/regions",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "regions"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "employees",
+          "item": [
+            {
+              "name": "findAll",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/employees?page=1&limit=3",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "employees"
+                  ],
+                  "query": [
+                    {
+                      "key": "page",
+                      "value": "1"
+                    },
+                    {
+                      "key": "limit",
+                      "value": "3"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "create",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"first_name\": \"dian\",\r\n    \"last_name\": \"cahya\",\r\n    \"email\": \"diancp79@gmail.com\",\r\n    \"phone_number\": \"0813456526\",\r\n    \"hire_date\": \"2026-08-28\",\r\n    \"job_id\": 51,\r\n    \"salary\": 1500.78,\r\n    \"manager_id\": null,\r\n    \"department_id\": 87,\r\n    \"employment_status\": \"ACTIVE\",\r\n    \"employment_Type\": \"CONTRACT\",\r\n    \"termination_Date\": null\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/employees",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "employees"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"salary\": 1000.78\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/employees/150583",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "employees",
+                    "150583"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "terminate",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{hr_url}}/api/hr/employees/150583/terminate",
+                  "host": [
+                    "{{hr_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "hr",
+                    "employees",
+                    "150583",
+                    "terminate"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "payroll-service-api",
+      "item": [
+        {
+          "name": "ListDepartments",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3003/api/payroll/hr-grpc/departments",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "payroll",
+                "hr-grpc",
+                "departments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findEmployeeById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3003/api/payroll/hr/employees/50052",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "payroll",
+                "hr",
+                "employees",
+                "50052"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CreateDepartment",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"department_name\": \"Office Boys\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3003/api/payroll/hr/departments",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "payroll",
+                "hr",
+                "departments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollRun",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"run_code\": \"PAY-2026-05\",\r\n  \"period_month\": 5,\r\n  \"period_year\": 2026,\r\n  \"department_id\": null,\r\n  \"run_type\": \"REGULAR\",\r\n  \"generated_by\": 150525\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3003/api/fin/payroll-runs",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "fin",
+                "payroll-runs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollEligible",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3003/api/fin/payroll-runs/:id/eligible-employees",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "fin",
+                "payroll-runs",
+                ":id",
+                "eligible-employees"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "131d628a-57e7-4b3f-87bd-9f57262d1820"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollRunPeriod",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{jwt_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{payroll_url}}api/fin/payroll-runs",
+              "host": [
+                "{{payroll_url}}api"
+              ],
+              "path": [
+                "fin",
+                "payroll-runs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollRunUpdate",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"run_code\": \"PAY-2026-11\",\r\n  \"period_month\": 11,\r\n  \"period_year\": 2026,\r\n  \"department_id\": null,\r\n  \"run_type\": \"REGULAR\",\r\n  \"generated_by\": 150525,\r\n  \"description\": \"masih preview\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3003/api/fin/payroll-runs/:id",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "fin",
+                "payroll-runs",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "092815cc-7122-4548-bfc6-1852991c227f"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollRunGenerate",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "localhost:3003/api/fin/payroll-runs/:id/generate",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "fin",
+                "payroll-runs",
+                ":id",
+                "generate"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "6fce4bd5-4ce6-461f-823a-e181947fa9e4"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollRunProcess",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3003/api/fin/payroll-runs/:id/progress",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "fin",
+                "payroll-runs",
+                ":id",
+                "progress"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "3510b5b2-39fe-4365-ab00-48f2d29e0abd"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollRunTotal",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3003/api/fin/payroll-runs/:id",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "fin",
+                "payroll-runs",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "67116354-635e-40f3-a724-73ccbce49f7e"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PayrollRunApproved",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \r\n    \"approved_by\": 150523,\r\n    \"level\": \"UTAMA\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3003/api/fin/payroll-runs/:id/approve",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "fin",
+                "payroll-runs",
+                ":id",
+                "approve"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "6a28f514-2a36-4621-8ddd-1fcdb7dbd460"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "practise-service-api",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"department_name\": \"Office Boys\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3003/api/payroll/hr/departments",
+              "host": [
+                "localhost"
+              ],
+              "port": "3003",
+              "path": [
+                "api",
+                "payroll",
+                "hr",
+                "departments"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "auth_url",
+      "value": "http://localhost:3001"
+    },
+    {
+      "key": "hr_url",
+      "value": "http://localhost:3002"
+    },
+    {
+      "key": "jwt_token",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0lmt",
+      "secret": true
+    },
+    {
+      "key": "payroll_url",
+      "value": "http://localhost:3003"
+    }
+  ]
+}
